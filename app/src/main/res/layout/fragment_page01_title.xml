@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_farm_title"
+    android:contentDescription="@string/cd_title_bg">
+
+    <ImageView
+        android:id="@+id/img_story_sun"
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="18dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_story_sun"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Drifting clouds (animated in code) -->
+    <ImageView
+        android:id="@+id/img_cloud1"
+        android:layout_width="126dp"
+        android:layout_height="63dp"
+        android:layout_marginStart="94dp"
+        android:layout_marginTop="60dp"
+        android:alpha="0.9"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cloud2"
+        android:layout_width="110dp"
+        android:layout_height="55dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="62dp"
+        android:alpha="0.8"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cloud3"
+        android:layout_width="90dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="170dp"
+        android:layout_marginTop="108dp"
+        android:alpha="0.7"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- App title, upper third (animated pop-in) -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="132dp"
+        android:gravity="center"
+        android:text="@string/page1_title"
+        android:textColor="@color/bibo_text"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:shadowColor="#80FFFFFF"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="6"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bibo's spoken intro as a speech bubble (animated pop-in) -->
+    <TextView
+        android:id="@+id/tv_bibo_bubble"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:gravity="center"
+        android:text="@string/page1_vo_bibo_intro"
+        android:textColor="@color/bibo_text"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Mascot (breathing idle; tap to wave). -->
+    <FrameLayout
+        android:id="@+id/mascot_container"
+        android:layout_width="210dp"
+        android:layout_height="280dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="18dp"
+        app:layout_constraintTop_toBottomOf="@id/tv_bibo_bubble"
+        app:layout_constraintBottom_toTopOf="@id/btn_go_to_farm"
+        app:layout_constraintVertical_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/img_mascot"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_bibo_idle"
+            android:contentDescription="@string/cd_bibo" />
+    </FrameLayout>
+
+    <!-- Go to Farm button (gentle pulse) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_go_to_farm"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="56dp"
+        android:text="@string/page1_btn_go_to_farm"
+        android:textColor="@color/bibo_button_text"
+        android:textStyle="bold"
+        android:textSize="19sp"
+        app:backgroundTint="@color/bibo_button"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

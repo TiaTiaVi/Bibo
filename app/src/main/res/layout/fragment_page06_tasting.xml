@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page6_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_farm_wide">
+
+    <!-- Bibo close-up face -->
+    <ImageView
+        android:id="@+id/img_face"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bibo_face"
+        android:contentDescription="@string/cd_bibo_face"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.40" />
+
+    <!-- Tomato near Bibo's mouth (frames swapped in code) -->
+    <ImageView
+        android:id="@+id/img_tomato"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/tomato_whole"
+        android:contentDescription="@string/cd_tomato"
+        app:layout_constraintEnd_toEndOf="@id/img_face"
+        app:layout_constraintBottom_toBottomOf="@id/img_face"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Juice splash overlay (shown on the last bite frame) -->
+    <ImageView
+        android:id="@+id/img_juice"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_juice"
+        android:visibility="invisible"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toStartOf="@id/img_tomato"
+        app:layout_constraintEnd_toEndOf="@id/img_tomato"
+        app:layout_constraintTop_toTopOf="@id/img_tomato"
+        app:layout_constraintBottom_toBottomOf="@id/img_tomato" />
+
+    <!-- "Yum!" sparkle, pops near the face on the bite frame -->
+    <ImageView
+        android:id="@+id/img_yum_sparkle"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_sparkle"
+        android:visibility="invisible"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toStartOf="@id/img_face"
+        app:layout_constraintTop_toTopOf="@id/img_face"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="18dp" />
+
+    <ImageView
+        android:id="@+id/img_yum_sparkle2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_sparkle"
+        android:visibility="invisible"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="@id/img_face"
+        app:layout_constraintTop_toTopOf="@id/img_face"
+        android:layout_marginEnd="54dp"
+        android:layout_marginTop="56dp" />
+
+    <!-- Bibo's excited line -->
+    <TextView
+        android:id="@+id/tv_line"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="60dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:gravity="center"
+        android:text="@string/page6_line"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- subtle tap hint -->
+    <TextView
+        android:id="@+id/tv_skip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        android:text="@string/page6_skip_hint"
+        android:textColor="@color/bibo_text_muted"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

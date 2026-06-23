@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page2_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_farm_wide"
+    android:contentDescription="@string/cd_farm_bg">
+
+    <ImageView
+        android:id="@+id/img_story_sun"
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_marginTop="34dp"
+        android:layout_marginStart="18dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_story_sun"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Drifting clouds (animated) -->
+    <ImageView
+        android:id="@+id/img_cloud"
+        android:layout_width="128dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="94dp"
+        android:layout_marginTop="70dp"
+        android:alpha="0.85"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cloud2"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="40dp"
+        android:alpha="0.75"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cloud3"
+        android:layout_width="84dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="260dp"
+        android:layout_marginTop="20dp"
+        android:alpha="0.65"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cloud"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Balsam plant, at Uncle's right side (out of Bibo's walking path) -->
+    <ImageView
+        android:id="@+id/balsam_container"
+        android:layout_width="70dp"
+        android:layout_height="100dp"
+        android:layout_marginEnd="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/plant_balsam"
+        android:contentDescription="@string/cd_balsam"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/uncle_container" />
+
+    <!-- Uncle, just left of his plant, ~60% down -->
+    <ImageView
+        android:id="@+id/uncle_container"
+        android:layout_width="116dp"
+        android:layout_height="166dp"
+        android:layout_marginEnd="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/char_uncle"
+        android:contentDescription="@string/cd_uncle"
+        app:layout_constraintEnd_toStartOf="@id/balsam_container"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.60" />
+
+    <!-- Sparkle over the balsam flower (shown on arrival) -->
+    <ImageView
+        android:id="@+id/img_sparkle"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_sparkle"
+        android:visibility="invisible"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="@id/balsam_container"
+        app:layout_constraintBottom_toTopOf="@id/balsam_container"
+        app:layout_constraintStart_toStartOf="@id/balsam_container"
+        app:layout_constraintEnd_toEndOf="@id/balsam_container" />
+
+    <!-- Uncle's speech bubble, hugging his head, with a tail pointing to him -->
+    <TextView
+        android:id="@+id/tv_uncle_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="250dp"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:gravity="center"
+        android:text="@string/page2_vo_uncle_call"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="@id/uncle_container"
+        app:layout_constraintBottom_toTopOf="@id/uncle_container" />
+
+    <ImageView
+        android:id="@+id/img_bubble_tail"
+        android:layout_width="20dp"
+        android:layout_height="15dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/ui_bubble_tail"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toBottomOf="@id/tv_uncle_bubble"
+        app:layout_constraintStart_toStartOf="@id/uncle_container"
+        app:layout_constraintEnd_toEndOf="@id/uncle_container" />
+
+    <!-- Bibo, far left, ~66% down. Draggable / tap / swipe to walk. -->
+    <ImageView
+        android:id="@+id/bibo_container"
+        android:layout_width="84dp"
+        android:layout_height="122dp"
+        android:layout_marginStart="12dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/char_bibo"
+        android:contentDescription="@string/cd_bibo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.66" />
+
+    <!-- Footprint trail prompt: from Bibo toward Uncle -->
+    <ImageView
+        android:id="@+id/img_trail"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_footprint_trail"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toEndOf="@id/bibo_container"
+        app:layout_constraintEnd_toStartOf="@id/uncle_container"
+        app:layout_constraintTop_toTopOf="@id/bibo_container"
+        app:layout_constraintBottom_toBottomOf="@id/bibo_container"
+        app:layout_constraintVertical_bias="0.82" />
+
+    <!-- Pecking chicken on the path -->
+    <ImageView
+        android:id="@+id/img_chicken"
+        android:layout_width="76dp"
+        android:layout_height="68dp"
+        android:layout_marginStart="116dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/char_chicken"
+        android:contentDescription="@string/cd_chicken"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.82" />
+
+    <!-- Walk hint, pinned to the bottom so it never covers the characters -->
+    <TextView
+        android:id="@+id/tv_walk_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ui_btn_primary"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="@string/page2_walk_hint"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Next button: hidden until Bibo reaches Uncle, then the child taps it -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_next"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginBottom="28dp"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        android:visibility="gone"
+        android:text="@string/page3_next"
+        android:textColor="@color/bibo_button_text"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:backgroundTint="@color/bibo_button"
+        app:cornerRadius="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

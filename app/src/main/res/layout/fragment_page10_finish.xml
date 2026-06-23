@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page10_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_potting">
+
+    <TextView
+        android:id="@+id/tv_title10"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:gravity="center"
+        android:text="@string/page10_title"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="26sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_award"
+        android:layout_width="190dp"
+        android:layout_height="210dp"
+        android:layout_marginTop="14dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_award"
+        android:contentDescription="@string/cd_award"
+        app:layout_constraintTop_toBottomOf="@id/tv_title10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_sub10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:text="@string/page10_subtitle"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/img_award"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_bibo10"
+        android:layout_width="140dp"
+        android:layout_height="186dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/char_bibo"
+        android:contentDescription="@string/cd_bibo"
+        app:layout_constraintTop_toBottomOf="@id/tv_sub10"
+        app:layout_constraintBottom_toTopOf="@id/tv_body10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_body10"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:gravity="center"
+        android:text="@string/page10_body"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@id/btn_replay"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_replay"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        android:text="@string/page10_replay"
+        android:textColor="@color/bibo_button_text"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:backgroundTint="@color/bibo_button"
+        app:cornerRadius="28dp"
+        android:layout_marginBottom="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

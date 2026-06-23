@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generic placeholder used everywhere art is not ready yet. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/bibo_placeholder_fill" />
+    <stroke android:width="2dp" android:color="@color/bibo_placeholder_stroke" />
+    <corners android:radius="16dp" />
+</shape>

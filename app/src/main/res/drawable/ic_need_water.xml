@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Water drop — consistent need icon used on Pages 7, 8 and 9.
+  Bold blue teardrop with a small white highlight to make it look crisp
+  at small sizes (chip = ~28dp, quiz card = ~40dp).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Drop body -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M12,2 C12,2 4.5,11 4.5,15.5 A7.5,7.5 0 0 0 19.5,15.5 C19.5,11 12,2 12,2 Z" />
+
+    <!-- Shine highlight -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M9.5,12 Q9,14 9.5,15.5 Q8,14.5 8.5,12 Z" />
+
+</vector>

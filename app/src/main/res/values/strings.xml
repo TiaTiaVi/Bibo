@@ -1,0 +1,215 @@
+<resources>
+    <string name="app_name">Bibo\'s Planting Diary</string>
+
+    <!-- Skeleton / stub UI -->
+    <string name="stub_page_label">Page %1$d of %2$d</string>
+    <string name="stub_art_placeholder">[ ART PLACEHOLDER ]</string>
+    <string name="stub_next">Next</string>
+    <string name="stub_restart">Restart Story</string>
+
+    <!-- ============ PAGE 1 — Title Screen ============ -->
+    <string name="page1_title">Bibo\'s Planting Diary</string>
+    <string name="page1_btn_go_to_farm">Go to Farm</string>
+    <!-- Voice-over line spoken by Bibo on load (text kept for reference / subtitles) -->
+    <string name="page1_vo_bibo_intro">Hi, I\'m Bibo! This is Bibo\'s Planting Diary. So, let\'s go meet Bibo\'s uncle!</string>
+    <string name="page1_mascot_label">BIBO</string>
+
+    <!-- ============ PAGE 2 — Farm Arrival ============ -->
+    <string name="page2_walk_hint">Drag Bibo to Uncle →</string>
+    <!-- Uncle\'s voice-over line on load -->
+    <string name="page2_vo_uncle_call">Bibo, come here! Look at my balsam plant — it has a pretty flower now!</string>
+    <!-- Uncle\'s line once Bibo arrives (storytelling beat) -->
+    <string name="page2_vo_uncle_arrive">There you are, Bibo! Come, let\'s take a closer look together!</string>
+    <string name="page2_bibo_label">BIBO</string>
+    <string name="page2_uncle_label">UNCLE</string>
+    <string name="page2_balsam_label">BALSAM</string>
+
+    <!-- Content descriptions (accessibility) -->
+    <string name="cd_bibo">Bibo the boy character</string>
+    <string name="cd_uncle">Bibo\'s uncle</string>
+    <string name="cd_balsam">A balsam plant</string>
+    <string name="cd_title_bg">Farm title background</string>
+    <string name="cd_farm_bg">Wide farm background</string>
+    <string name="cd_chicken">A friendly chicken</string>
+    <string name="page1_tap_hint">Tap \"Go to Farm\" to begin</string>
+
+    <!-- ============ Shared plant-part labels (tiles, slots, slot fills) ============ -->
+    <string name="part_flower">Flower</string>
+    <string name="part_stem">Stem</string>
+    <string name="part_leaf">Leaf</string>
+    <string name="part_root">Root</string>
+
+    <!-- ============ PAGE 3 — Plant Parts (Dynamic Annotation) ============ -->
+    <string name="page3_intro">Balsam plants and tomato plants both have special parts that work together. Tap each part to find out what it does!</string>
+    <string name="page3_part_flower">I\'m the flower! In many flowering plants, flowers help make fruits or seeds so new plants can grow.</string>
+    <string name="page3_part_stem">I\'m the stem! I carry water from the roots and food from the leaves to the whole plant.</string>
+    <string name="page3_part_leaf">I\'m the leaf! I use sunlight to make food for the plant.</string>
+    <string name="page3_part_root">I\'m the root! I drink up water from the soil, and I hold the plant steady and strong.</string>
+    <string name="page3_next">Next</string>
+    <string name="page3_hint">Tap all 4 parts to continue</string>
+    <string name="cd_plant_diagram">A plant showing its flower, stem, leaf and root</string>
+    <string name="cd_help">Help — hear it again</string>
+    <string name="cd_progress_dot">Progress</string>
+
+    <!-- ============ PAGE 4 — Drag-and-Drop Quiz ============ -->
+    <string name="page4_prompt">Now you try! Drag each label onto the right part of the plant.</string>
+    <!-- %1$s = part name, e.g. "Flower" -->
+    <string name="page4_correct">Yes! That\'s the %1$s!</string>
+    <string name="page4_complete">Great job, Bibo! You labeled the whole plant!</string>
+    <string name="page4_next">Next</string>
+
+    <!-- ============ PAGE 5 — Why Plants Matter ============ -->
+    <string name="page5_intro">Oh, now Bibo knows all the parts of a plant! But Uncle, why are plants so important?</string>
+    <string name="page5_habitat">Plants give animals a cozy home.</string>
+    <string name="page5_air">Plants make the air clean and fresh for us to breathe.</string>
+    <string name="page5_medicine">Some plants can be used as medicine to help us feel better.</string>
+    <string name="page5_food">Plants give us yummy food — like this tomato!</string>
+    <string name="page5_uncle_hand">Plants give us food too. Here, Bibo — try this sweet, juicy tomato!</string>
+    <string name="page5_next">Pick a Tomato</string>
+    <string name="page5_ready_to_taste">Great exploring! Now see how plants give us food.</string>
+    <string name="page5_tap_tomato">Tap the tomato!</string>
+    <string name="page5_tap_hint">👆 Tap the 4 icons to find out why!</string>
+    <string name="cd_habitat">Habitat — homes for animals</string>
+    <string name="cd_air">Air — plants clean the air</string>
+    <string name="cd_medicine">Medicine from plants</string>
+    <string name="cd_food">Food from plants</string>
+    <string name="cd_tomato">A ripe tomato</string>
+
+    <!-- ============ PAGE 6 — Tomato Tasting ============ -->
+    <string name="page6_line">Wow! It\'s so sweet and juicy! I also want to learn how to plant a tomato!</string>
+    <string name="page6_skip_hint">tap to continue</string>
+    <string name="cd_bibo_face">Bibo\'s happy face</string>
+
+    <!-- ============ PAGE 7 — Planting Simulation ============ -->
+    <string name="page7_intro">Let\'s plant a tomato seed! Tap the soil bag.</string>
+    <string name="page7_done_water">Done watering 🌱</string>
+    <!-- germination needs: water, air, warmth (suitable temperature) -->
+    <string name="page7_need_water">💧</string>
+    <string name="page7_need_air">💨</string>
+    <string name="page7_need_temp">🌡️</string>
+    <string name="page7_spot_cold">❄️</string>
+    <string name="page7_spot_warm">☀️</string>
+    <string name="page7_spot_hot">🔥</string>
+    <string name="page7_air_tip">Seeds need air too! Cover the seed gently with soil.</string>
+    <string name="page7_temp_prompt">Find a warm, cozy spot!</string>
+    <string name="page7_temp_cold">Brrr, too cold!</string>
+    <string name="page7_temp_hot">Ouch, too hot!</string>
+    <string name="page7_temp_ok">Just right!</string>
+    <string name="page7_germinate_summary">Water, air, and warmth — it can grow! 🌱</string>
+    <string name="page7_dream_line">Mmm... Bibo feels so sleepy and cozy. Let\'s close our eyes and dream together...</string>
+    <string name="cd_spot_cold">A cold, snowy spot</string>
+    <string name="cd_spot_warm">A warm, cozy spot</string>
+    <string name="cd_spot_hot">A very hot spot</string>
+    <string name="page7_try_again">Try Again</string>
+    <string name="page7_next">Next</string>
+    <string name="cd_pot">A plant pot</string>
+    <string name="cd_soil">Bag of soil</string>
+    <string name="cd_seed">A seed</string>
+    <string name="cd_sun">Sun — tap to change sunlight</string>
+    <string name="cd_can">Watering can — tap to water</string>
+    <string name="cd_food_shaker">Plant food — tap to feed</string>
+    <!-- step-by-step flow -->
+    <string name="page7_step_soil">Tap the soil bag!</string>
+    <string name="page7_step_seed">Tap the seed!</string>
+    <string name="page7_step_cover">Cover the seed!</string>
+    <string name="page7_step_water">Water it!</string>
+    <!-- outcome reasons (spoken + shown) -->
+    <string name="page7_reason_dry">Too dry — let\'s try again!</string>
+    <string name="page7_reason_much">Too much water — let\'s try again!</string>
+    <string name="page7_water_dry">Needs more water</string>
+    <string name="page7_water_good">Just right! 💧</string>
+    <string name="page7_water_much">Too much water!</string>
+
+    <!-- ============ PAGE 8 — How a Tomato Grows (life cycle + basic needs) ============ -->
+    <string name="page8_intro">Now let\'s follow Bibo\'s tomato dream and see how the plant grows.</string>
+    <string name="page8_dream_title">Bibo\'s Tomato Dream</string>
+    <string name="page8_next">Next</string>
+    <string name="page8_tap_skip">tap to skip</string>
+    <string name="page8_replay_hint">👆 Tap any stage to see it again!</string>
+    <string name="page8_stage_seed_short">1 Seed</string>
+    <string name="page8_stage_sprout_short">2 Sprout</string>
+    <string name="page8_stage_plant_short">3 Plant</string>
+    <string name="page8_stage_flower_short">4 Flower</string>
+    <string name="page8_stage_fruit_short">5 Fruit</string>
+    <string name="page8_stage_seed">1. Seed</string>
+    <string name="page8_stage_germination">2. Germination</string>
+    <string name="page8_stage_seedling">3. Young Plant</string>
+    <string name="page8_stage_flowering">4. Flowers</string>
+    <string name="page8_stage_fruit">5. Fruit</string>
+    <string name="vo_stage_seed">Step 1 of the tomato life cycle — the seed! It sleeps quietly in warm soil, waiting to wake up.</string>
+    <string name="vo_stage_germination">Step 2 — germination! Water, air, and warmth wake the seed up. A tiny sprout pushes out of the soil!</string>
+    <string name="vo_stage_seedling">Step 3 — young plant! Green leaves open wide to catch sunlight and make food.</string>
+    <string name="vo_stage_flowering">Step 4 — flowers! Pretty yellow flowers bloom. Bees and butterflies love them!</string>
+    <string name="vo_stage_fruit">Step 5 — tomato! The flowers become juicy tomatoes. Each one holds new seeds inside!</string>
+    <string name="vo_stage_cycle">That\'s the full life cycle of a tomato! Seed, sprout, plant, flower, tomato — and then new seeds start all over again!</string>
+    <string name="page8_stage_seed_brief">A tomato starts as a tiny seed.</string>
+    <string name="page8_stage_germination_brief">Water, air, and warmth help it sprout.</string>
+    <string name="page8_stage_seedling_brief">Leaves open and begin making food.</string>
+    <string name="page8_stage_flowering_brief">Yellow flowers grow on the plant.</string>
+    <string name="page8_stage_fruit_brief">Flowers become tomatoes with new seeds inside.</string>
+    <string name="page8_icon_water">💧</string>
+    <string name="page8_icon_air">💨</string>
+    <string name="page8_icon_sun">☀️</string>
+    <string name="page8_icon_nutrient">🌱</string>
+    <string name="page8_icon_warm">🌡️</string>
+    <string name="cd_bibo_sleeping">Bibo sleeping and dreaming</string>
+    <string name="cd_dream_video">A video of a tomato plant growing</string>
+    <string name="cd_dream_plant">The dream plant growing</string>
+    <!-- Cycle wheel additions -->
+    <string name="page8_grow_btn">🌱 Grow</string>
+    <string name="page8_grow_again_btn">🔄 Grow Again</string>
+    <string name="page8_skip">Skip ▶</string>
+    <string name="page8_new_life_seed">🌟 You completed the tomato life cycle! The fruit holds new seeds — and it all starts again!</string>
+    <string name="page8_seed_need_line">To germinate, a seed needs:</string>
+    <string name="page8_plant_need_line">To keep growing, it needs:</string>
+    <string name="page8_icon_water_full">Water</string>
+    <string name="page8_icon_air_full">Air</string>
+    <string name="page8_icon_warm_full">Warmth</string>
+    <string name="page8_icon_sun_full">Sunlight</string>
+    <string name="page8_icon_nutrient_full">Nutrients</string>
+
+    <!-- ============ PAGE 9 — Fun Quiz ============ -->
+    <!-- Germination quiz (Round 1.5) -->
+    <string name="page9_q_germinate">What does a seed need to germinate?</string>
+    <string name="page9_q_germinate_hint">Think about what wakes a seed up!</string>
+    <string name="page9_q_germinate_wrong">A seed doesn\'t need that to sprout.</string>
+    <string name="page9_q_germinate_done">Yes! Warmth, air, and water wake the seed up! 🌱</string>
+    <string name="card_warmth">Warmth</string>
+    <string name="card_chocolate">Chocolate</string>
+    <string name="card_music">Music</string>
+
+    <string name="page9_title">🎉 Quiz Time!</string>
+    <string name="page9_q1">Let\'s arrange the growth stages of a tomato plant!</string>
+    <string name="page9_q1_hint">Try the chant: seed, sprout, plant, flower, fruit.</string>
+    <string name="page9_q1_done">Yes! Seed to fruit!</string>
+    <string name="page9_q2">What does a plant need?</string>
+    <string name="page9_q2_wrong">Plants don\'t need that to grow!</string>
+    <string name="page9_done">Great job! Plants need water, air, sunlight, and nutrients!</string>
+    <string name="page9_next">Next</string>
+    <string name="card_water">Water</string>
+    <string name="card_air">Air</string>
+    <string name="card_sun">Sunlight</string>
+    <string name="card_nutrients">Nutrients</string>
+    <string name="card_candy">Candy</string>
+    <string name="card_toy">Toy</string>
+    <string name="card_tv">TV</string>
+    <string name="stage_seed_label">Seed</string>
+    <string name="stage_germination_label">Sprout</string>
+    <string name="stage_young_label">Plant</string>
+    <string name="stage_flower_label">Flower</string>
+    <string name="stage_fruit_label">Fruit</string>
+
+    <!-- ============ PAGE 10 — Celebration Finish ============ -->
+    <string name="page10_title">🌟 You Did It! 🌟</string>
+    <string name="page10_subtitle">You\'re a Little Plant Hero!</string>
+    <string name="page10_body">You planted a seed, watched it grow, and tasted your own tomato. Great job!</string>
+    <string name="page10_replay">▶ Read Bibo\'s Diary Again</string>
+    <string name="page10_vo">Hooray! You did it! You followed Bibo\'s planting diary all the way to a new tomato plant. You are a Little Plant Hero now!</string>
+    <string name="cd_award">A gold star award</string>
+
+    <!-- Outcome lines (spoken) -->
+    <string name="vo_outcome_dead">Oh no, the little plant could not grow. Let\'s try again!</string>
+    <string name="vo_outcome_weak">It grew a little, but it needs more care. Try again!</string>
+    <string name="vo_outcome_healthy">Yes! You grew a healthy green plant. Well done!</string>
+    <string name="vo_outcome_excellent">Wow! A perfect, thriving tomato plant! You\'re a super gardener!</string>
+</resources>

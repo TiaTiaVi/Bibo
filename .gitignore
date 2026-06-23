@@ -1,0 +1,33 @@
+# Android build artifacts
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+
+# Android Studio IDE
+.idea/
+*.iml
+*.hprof
+.cxx/
+
+# Generated files
+gen/
+out/
+local.properties
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Kotlin/Java caches
+*.kotlin_module
+
+# Signed APKs
+*.keystore
+*.jks

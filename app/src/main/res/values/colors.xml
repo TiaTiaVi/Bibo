@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Bibo placeholder palette (swap when real art/branding arrives) -->
+    <color name="bibo_bg">#FFEFF6E6</color>
+    <color name="bibo_text">#FF2E5018</color>
+    <color name="bibo_text_muted">#FF7A8A6A</color>
+    <color name="bibo_placeholder_fill">#FFDCE8CC</color>
+    <color name="bibo_placeholder_stroke">#FF9FBF7F</color>
+    <color name="bibo_placeholder_text">#FF6B7E55</color>
+
+    <!-- Warm storybook button colors -->
+    <color name="bibo_button">#FFF2A33D</color>
+    <color name="bibo_button_text">#FFFFFFFF</color>
+    <color name="bibo_sun_warm">#FFFFD86B</color>
+
+    <!-- Page 7 temperature-choice full-screen feedback tints -->
+    <color name="temp_tint_cold">#5599D6FF</color>
+    <color name="temp_tint_hot">#55FF6B4A</color>
+    <color name="temp_tint_warm">#55FFD86B</color>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Nutrient icon for Page 8 needs chips.
+  A small green plant sprouting from brown soil, with three yellow sparkle-dots
+  in the soil representing nutrient granules kids can relate to.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Soil ground -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M1,24 L23,24 L23,19 Q17,15.5 12,15.5 Q7,15.5 1,19 Z" />
+
+    <!-- Plant stem -->
+    <path
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M12,15.5 L12,8" />
+
+    <!-- Left leaf -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M12,12 Q7.5,11 6.5,7.5 Q10.5,8 12,11.5 Z" />
+
+    <!-- Right leaf -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M12,10 Q16.5,8.5 17.5,5 Q13.5,6.5 12,10 Z" />
+
+    <!-- Nutrient dot left -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M5.5,21 C5.5,20.2 6.1,19.5 7,19.5 C7.9,19.5 8.5,20.2 8.5,21 C8.5,21.8 7.9,22.5 7,22.5 C6.1,22.5 5.5,21.8 5.5,21 Z" />
+
+    <!-- Nutrient dot centre -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M11,22 C11,21.4 11.4,21 12,21 C12.6,21 13,21.4 13,22 C13,22.6 12.6,23 12,23 C11.4,23 11,22.6 11,22 Z" />
+
+    <!-- Nutrient dot right -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M15.5,21 C15.5,20.2 16.1,19.5 17,19.5 C17.9,19.5 18.5,20.2 18.5,21 C18.5,21.8 17.9,22.5 17,22.5 C16.1,22.5 15.5,21.8 15.5,21 Z" />
+
+</vector>

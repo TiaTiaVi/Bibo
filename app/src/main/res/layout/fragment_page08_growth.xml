@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page8_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_dream"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <ImageView
+        android:id="@+id/img_sleep"
+        android:layout_width="112dp"
+        android:layout_height="104dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginBottom="10dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bibo_sleeping"
+        android:contentDescription="@string/cd_bibo_sleeping"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_caption8"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="34dp"
+        android:layout_marginEnd="34dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:gravity="center"
+        android:text="@string/page8_intro"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        android:lineSpacingExtra="3dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/dream_mist_left8"
+        android:layout_width="150dp"
+        android:layout_height="250dp"
+        android:layout_marginStart="-72dp"
+        android:alpha="0.75"
+        android:background="@drawable/ui_dream_mist_blob"
+        android:importantForAccessibility="no"
+        app:layout_constraintTop_toTopOf="@id/img_ring"
+        app:layout_constraintBottom_toBottomOf="@id/img_ring"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@+id/dream_mist_right8"
+        android:layout_width="160dp"
+        android:layout_height="260dp"
+        android:layout_marginEnd="-78dp"
+        android:alpha="0.75"
+        android:background="@drawable/ui_dream_mist_blob"
+        android:importantForAccessibility="no"
+        app:layout_constraintTop_toTopOf="@id/img_ring"
+        app:layout_constraintBottom_toBottomOf="@id/img_ring"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Green life-cycle ring -->
+    <ImageView
+        android:id="@+id/img_ring"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginTop="10dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ui_cycle_ring"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toBottomOf="@id/tv_caption8"
+        app:layout_constraintBottom_toTopOf="@id/tv_stage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Stage 1: Seed — top of ring (angle 0) -->
+    <FrameLayout
+        android:id="@+id/node0"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="@drawable/ui_stage_card_active"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintCircle="@id/img_ring"
+        app:layout_constraintCircleRadius="116dp"
+        app:layout_constraintCircleAngle="0">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plant_stage_seed_visible"
+            android:contentDescription="@string/page8_stage_seed" />
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/ui_badge_yellow"
+            android:gravity="center"
+            android:text="1"
+            android:textStyle="bold"
+            android:textColor="#FF3A2A1A"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+    <!-- Stage 2: Germination -->
+    <FrameLayout
+        android:id="@+id/node1"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="@drawable/ui_stage_card"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintCircle="@id/img_ring"
+        app:layout_constraintCircleRadius="116dp"
+        app:layout_constraintCircleAngle="72">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plant_stage_germination_clear"
+            android:contentDescription="@string/page8_stage_germination" />
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/ui_badge_yellow"
+            android:gravity="center"
+            android:text="2"
+            android:textStyle="bold"
+            android:textColor="#FF3A2A1A"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+    <!-- Stage 3: Young Plant -->
+    <FrameLayout
+        android:id="@+id/node2"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="@drawable/ui_stage_card"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintCircle="@id/img_ring"
+        app:layout_constraintCircleRadius="116dp"
+        app:layout_constraintCircleAngle="144">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plant_stage_young_plant_clear"
+            android:contentDescription="@string/page8_stage_seedling" />
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/ui_badge_yellow"
+            android:gravity="center"
+            android:text="3"
+            android:textStyle="bold"
+            android:textColor="#FF3A2A1A"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+    <!-- Stage 4: Flowering -->
+    <FrameLayout
+        android:id="@+id/node3"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="@drawable/ui_stage_card"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintCircle="@id/img_ring"
+        app:layout_constraintCircleRadius="116dp"
+        app:layout_constraintCircleAngle="216">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plant_stage_flowering"
+            android:contentDescription="@string/page8_stage_flowering" />
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/ui_badge_yellow"
+            android:gravity="center"
+            android:text="4"
+            android:textStyle="bold"
+            android:textColor="#FF3A2A1A"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+    <!-- Stage 5: Fruit -->
+    <FrameLayout
+        android:id="@+id/node4"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="@drawable/ui_stage_card"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintCircle="@id/img_ring"
+        app:layout_constraintCircleRadius="116dp"
+        app:layout_constraintCircleAngle="288">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plant_stage_fruit"
+            android:contentDescription="@string/page8_stage_fruit" />
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/ui_badge_yellow"
+            android:gravity="center"
+            android:text="5"
+            android:textStyle="bold"
+            android:textColor="#FF3A2A1A"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+    <!-- Stage name shown in center of ring -->
+    <TextView
+        android:id="@+id/tv_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="116dp"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"
+        android:background="@drawable/ui_speech_bubble"
+        android:text="@string/page8_stage_seed"
+        android:textColor="@color/bibo_text"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="@id/img_ring"
+        app:layout_constraintBottom_toBottomOf="@id/img_ring"
+        app:layout_constraintStart_toStartOf="@id/img_ring"
+        app:layout_constraintEnd_toEndOf="@id/img_ring" />
+
+    <!-- Narration / stage description line -->
+    <TextView
+        android:id="@+id/tv_stage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:minHeight="44dp"
+        android:text="@string/vo_stage_seed"
+        android:textColor="#FFFFFFFF"
+        android:textSize="15sp"
+        android:lineSpacingExtra="2dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/ll_stage_needs"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Needs row: icons update per stage -->
+    <LinearLayout
+        android:id="@+id/ll_stage_needs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/btn_grow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tv_needs_line"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:gravity="center"
+            android:text="@string/page8_seed_need_line"
+            android:textColor="#FFFFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/needs_icon_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/need_water_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/ui_need_chip_dream"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_need_water"
+                android:contentDescription="@string/page8_icon_water_full" />
+
+            <ImageView
+                android:id="@+id/need_air_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/ui_need_chip_dream"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_need_air"
+                android:contentDescription="@string/page8_icon_air_full" />
+
+            <ImageView
+                android:id="@+id/need_warm_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/ui_need_chip_dream"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_need_warmth"
+                android:contentDescription="@string/page8_icon_warm_full" />
+
+            <ImageView
+                android:id="@+id/need_sun_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="7dp"
+                android:visibility="gone"
+                android:background="@drawable/ui_need_chip_dream"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_need_sun"
+                android:contentDescription="@string/page8_icon_sun_full" />
+
+            <ImageView
+                android:id="@+id/need_nutrients_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="7dp"
+                android:visibility="gone"
+                android:background="@drawable/ui_need_chip_dream"
+                android:padding="5dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_nutrients"
+                android:contentDescription="@string/page8_icon_nutrient_full" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Grow / Grow Again button (primary action) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_grow"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginBottom="38dp"
+        android:paddingStart="42dp"
+        android:paddingEnd="42dp"
+        android:text="@string/page8_grow_btn"
+        android:textColor="@color/bibo_button_text"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        app:backgroundTint="@color/bibo_button"
+        app:cornerRadius="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Next button: hidden until one full cycle is completed -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_next8"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="44dp"
+        android:paddingStart="30dp"
+        android:paddingEnd="30dp"
+        android:visibility="gone"
+        android:text="@string/page8_next"
+        android:textColor="@color/bibo_button_text"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:backgroundTint="@color/bibo_button"
+        app:cornerRadius="26dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Video overlay: plays once on page entry, then fades out to reveal wheel -->
+    <FrameLayout
+        android:id="@+id/video_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_dream"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <View
+            android:layout_width="190dp"
+            android:layout_height="310dp"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="-90dp"
+            android:alpha="0.8"
+            android:background="@drawable/ui_dream_mist_blob" />
+
+        <View
+            android:layout_width="210dp"
+            android:layout_height="330dp"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="-100dp"
+            android:alpha="0.8"
+            android:background="@drawable/ui_dream_mist_blob" />
+
+        <VideoView
+            android:id="@+id/video_view8"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_skip_video"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="14dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="@string/page8_skip"
+            android:textColor="#FFFFFFFF"
+            android:textSize="13sp"
+            app:strokeColor="#80FFFFFF"
+            app:cornerRadius="20dp" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

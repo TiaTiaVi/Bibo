@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Warmth / Temperature icon — simple thermometer with a bold red bulb.
+  Children immediately recognise this as "hot / warm".
+  Used consistently across Pages 8 and 9.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Thermometer tube outline -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M13.5,3.5 A1.5,1.5 0 0 0 10.5,3.5 L10.5,14.5 A3.5,3.5 0 1 0 13.5,14.5 Z" />
+
+    <!-- Mercury fill (red column rising into bulb) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M12.8,9 L11.2,9 L11.2,15.2 Q10,15.7 10,17 A2,2 0 1 0 14,17 Q14,15.7 12.8,15.2 Z" />
+
+    <!-- Bulb highlight -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M10.8,17.3 A0.7,0.7 0 0 1 11.5,16.6 A0.7,0.7 0 0 1 12.2,17.3 A0.7,0.7 0 0 1 11.5,18 A0.7,0.7 0 0 1 10.8,17.3 Z" />
+
+    <!-- Degree tick lines on the right side -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M13.5,6 L15,6" />
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M13.5,9 L15,9" />
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M13.5,12 L15,12" />
+
+</vector>
